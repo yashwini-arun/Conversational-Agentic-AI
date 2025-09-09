@@ -1,0 +1,11 @@
+langgraph
+faster-whisper
+openai-whisper
+coqui-tts==0.22.1
+numpy
+sounddevice
+scipy
+requests
+duckduckgo-search
+beautifulsoup4
+torch  # CPU version; or use CUDA if you have GPU
